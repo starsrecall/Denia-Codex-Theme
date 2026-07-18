@@ -1,11 +1,25 @@
 # 达妮娅 · 泡影视阈 — ChatGPT/Codex 桌面美化包
 
+> **这是一次使用 OpenAI Codex 完成桌面端主题设计、脚本适配、调试与打包的尝试之作。**
+>
+> 本项目为非官方、非商业的同人美化项目，与 OpenAI、库洛游戏及《鸣潮》官方无隶属或合作关系。
+
 这是一套面向 Windows 版 ChatGPT/Codex 桌面端的达妮娅主题，包含两种使用方式：
 
 1. **官方配色主题**：只更换颜色与字体，稳定、安全，不加载角色壁纸。
 2. **完整角色皮肤**：加载 16:9 达妮娅壁纸、毛玻璃界面与氛围层，支持托盘切换和一键恢复。
 
 > 推荐先使用官方主题。如果你确认需要参考图那种“角色壁纸铺满窗口”的效果，再安装完整皮肤。
+
+![达妮娅主题效果预览](preview/Denia-Codex-Theme-preview.png)
+
+## 直接下载
+
+- [Windows 完整安装包 v1.2](release/Denia-Codex-Theme-v1.2-Windows.zip)
+- [达妮娅风格 Windows 图标](icons/Denia-ChatGPT.ico)
+- [图标 PNG 预览](icons/Denia-ChatGPT.png)
+
+下载 ZIP 并解压后，进入 `full-skin-windows`，双击 `Install-Denia-Theme.cmd` 即可开始安装。建议先阅读下方的兼容性与安全说明。
 
 ## 方案一：导入官方配色主题
 
@@ -74,6 +88,13 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\restore-dream-
 
 壁纸已专门为桌面端布局留出左侧与中部安全区；不要把带界面截图当作背景导入。
 
+## 图标
+
+- `icons/Denia-ChatGPT.ico`：适用于 Windows 快捷方式，包含多种常用尺寸。
+- `icons/Denia-ChatGPT.png`：图标预览及其他用途。
+
+Windows 中可以右键快捷方式，进入“属性 → 更改图标”，选择 `.ico` 文件。图标文件确定后不要随意移动，否则快捷方式可能失去图标。
+
 ## 兼容性与安全说明
 
 - 完整皮肤是非官方扩展，桌面端更新后可能需要重新运行安装脚本。
@@ -90,3 +111,5 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\restore-dream-
 - 壁纸：本次为该主题生成的原创衍生插画
 
 完整皮肤运行框架基于开源项目 `Fei-Away/Codex-Dream-Skin`，按其 MIT 许可使用；原许可文件已随包附带。角色及《鸣潮》相关权利归其权利人所有，本包仅供个人非商业美化使用。
+
+更多素材与权利说明见 [ASSET-NOTICE.md](ASSET-NOTICE.md)。
