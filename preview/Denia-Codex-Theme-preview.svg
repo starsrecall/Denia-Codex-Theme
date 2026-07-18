@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="wash" x1="0" x2="1">
+      <stop offset="0" stop-color="#12122a" stop-opacity=".62"/>
+      <stop offset=".58" stop-color="#18172d" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#18172d" stop-opacity=".08"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" x2="1">
+      <stop offset="0" stop-color="#141329" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#191830" stop-opacity=".66"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18172d" stop-opacity=".86"/>
+      <stop offset="1" stop-color="#231f39" stop-opacity=".44"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#080718" flood-opacity=".36"/>
+    </filter>
+    <style>
+      .ui { font-family: "LXGW WenKai", "KaiTi", "Noto Sans SC", serif; }
+      .ink { fill: #f8f2fa; }
+      .muted { fill: #c8bfd7; }
+      .faint { fill: #aba0ba; }
+      .line { stroke: #ead6f1; stroke-opacity: .18; }
+    </style>
+  </defs>
+
+  <image href="../wallpaper/Denia-Bubble-Vision-2560x1440.jpg" x="0" y="0" width="1600" height="1000" preserveAspectRatio="xMidYMid slice"/>
+  <rect width="1600" height="1000" fill="url(#wash)"/>
+
+  <rect x="0" y="0" width="1600" height="42" fill="#121123" fill-opacity=".82"/>
+  <line x1="0" y1="42" x2="1600" y2="42" class="line"/>
+  <g class="ui muted" font-size="13">
+    <text x="16" y="27">文件</text><text x="64" y="27">编辑</text><text x="112" y="27">视图</text><text x="160" y="27">帮助</text>
+    <text x="1510" y="27">—</text><text x="1546" y="27">□</text><text x="1581" y="27">×</text>
+  </g>
+
+  <rect x="0" y="42" width="280" height="958" fill="url(#side)"/>
+  <line x1="280" y1="42" x2="280" y2="1000" class="line"/>
+  <g class="ui">
+    <text x="24" y="92" class="ink" font-family="Georgia, serif" font-size="23" font-weight="600">Codex</text>
+    <text x="240" y="92" class="muted" font-size="21">⌕</text>
+
+    <rect x="14" y="115" width="252" height="40" rx="10" fill="#e58db4" fill-opacity=".18" stroke="#e58db4" stroke-opacity=".18"/>
+    <g font-size="14" class="ink">
+      <text x="31" y="141" fill="#efb3cd">✦</text><text x="62" y="141">新建任务</text>
+      <text x="31" y="185" fill="#efb3cd">▣</text><text x="62" y="185">已安排</text>
+      <text x="31" y="227" fill="#efb3cd">◇</text><text x="62" y="227">技能</text>
+      <text x="31" y="269" fill="#efb3cd">⌘</text><text x="62" y="269">插件</text>
+      <text x="31" y="311" fill="#efb3cd">◌</text><text x="62" y="311">聊天</text>
+    </g>
+    <text x="24" y="360" class="faint" font-size="12">项目</text>
+    <g font-size="13" class="muted">
+      <text x="24" y="398">⌄　CS106B 学习</text>
+      <text x="42" y="437">NameHash Assignment</text>
+      <text x="42" y="476">离散数学笔记</text>
+    </g>
+    <circle cx="26" cy="967" r="4" fill="#72d7b6"/>
+    <text x="39" y="971" class="faint" font-size="11" letter-spacing="1.2">BUBBLE VISION ONLINE</text>
+  </g>
+
+  <g class="ui">
+    <text x="314" y="78" class="ink" font-size="14">达妮娅 · 泡影视阈</text>
+    <rect x="442" y="59" width="62" height="24" rx="12" fill="#e58db4" fill-opacity=".16"/>
+    <text x="456" y="76" fill="#efb7cf" font-size="11">个人主题</text>
+
+    <g filter="url(#shadow)">
+      <rect x="338" y="142" width="742" height="278" rx="22" fill="url(#hero)" stroke="#f2ddec" stroke-opacity=".19"/>
+    </g>
+    <text x="374" y="190" fill="#efb7cf" font-size="11" font-weight="700" letter-spacing="2.4">DENIA · BUBBLE VISION</text>
+    <text x="374" y="248" class="ink" font-size="32" font-weight="700">今天，我们要创造什么？</text>
+    <text x="374" y="286" class="muted" font-size="14">把问题藏进泡影，把答案留给今天。</text>
+    <text x="374" y="312" class="muted" font-size="14">角色壁纸与原生界面保持同一层次，正文区域仍然清晰可读。</text>
+    <circle cx="380" cy="365" r="5" fill="#72d7b6"/>
+    <text x="396" y="370" fill="#bfb4cc" font-size="12">主题已加载 · 本机回环模式</text>
+
+    <g>
+      <rect x="338" y="440" width="238" height="102" rx="15" fill="#19172e" fill-opacity=".68" stroke="#f6e0ef" stroke-opacity=".13"/>
+      <rect x="589" y="440" width="238" height="102" rx="15" fill="#19172e" fill-opacity=".68" stroke="#f6e0ef" stroke-opacity=".13"/>
+      <rect x="840" y="440" width="238" height="102" rx="15" fill="#19172e" fill-opacity=".68" stroke="#f6e0ef" stroke-opacity=".13"/>
+      <g class="ink" font-size="13" font-weight="600"><text x="358" y="470">继续课程</text><text x="609" y="470">整理笔记</text><text x="860" y="470">检查作业</text></g>
+      <g class="muted" font-size="11"><text x="358" y="497">从环境配置与 NameHash 之后</text><text x="358" y="515">接着学习。</text><text x="609" y="497">把本次讲解提炼成结构化</text><text x="609" y="515">Markdown。</text><text x="860" y="497">运行测试并解释每一处结果。</text></g>
+    </g>
+
+    <g filter="url(#shadow)">
+      <rect x="430" y="823" width="760" height="126" rx="20" fill="#18172d" fill-opacity=".88" stroke="#f4dded" stroke-opacity=".21"/>
+    </g>
+    <text x="454" y="858" class="muted" font-size="14">描述一个任务，或输入 / 查看命令…</text>
+    <rect x="454" y="892" width="52" height="28" rx="14" fill="#e58db4" fill-opacity=".13"/><text x="470" y="911" class="muted" font-size="11">本地</text>
+    <rect x="514" y="892" width="52" height="28" rx="14" fill="#e58db4" fill-opacity=".13"/><text x="530" y="911" class="muted" font-size="11">自动</text>
+    <text x="582" y="911" class="faint" font-size="11">＋ 添加上下文</text>
+    <rect x="1136" y="883" width="36" height="36" rx="10" fill="#e58db4"/><text x="1147" y="908" fill="#241527" font-size="18" font-weight="700">↑</text>
+  </g>
+
+  <text x="1250" y="980" class="ui" fill="#ffffff" fill-opacity=".56" font-size="10" letter-spacing="1.8">CONCEPT PREVIEW · NOT A WALLPAPER</text>
+</svg>

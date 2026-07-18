@@ -1,0 +1,1 @@
+codex-theme-v1:{"codeThemeId":"dracula","theme":{"accent":"#E58DB4","contrast":82,"fonts":{"code":"Cascadia Code, JetBrains Mono, Consolas, monospace","ui":"KaiTi, STKaiti, Microsoft YaHei UI, serif"},"ink":"#F8F2FA","opaqueWindows":true,"semanticColors":{"diffAdded":"#72D7B6","diffRemoved":"#FF93A6","skill":"#9EB9FF"},"surface":"#18172D"},"variant":"dark"}

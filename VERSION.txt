@@ -1,0 +1,8 @@
+1.2
+
+Changes:
+- UI font changed to Windows KaiTi with safe fallbacks.
+- Code, terminal, diffs, and monospace content keep Cascadia Code / JetBrains Mono.
+- Verification wrapper now explains how to recover when no CDP session is active.
+- Multiline TOML configs are preserved byte-for-byte while the optional native appearance preset is skipped.
+- Restore shortcuts and tray controls avoid config rewrites when the native preset was skipped.

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "denia-bubble-vision",
+  "name": "达妮娅 · 泡影视阈",
+  "brandSubtitle": "DENIA · BUBBLE VISION",
+  "tagline": "把问题藏进泡影，把答案留给今天。",
+  "projectPrefix": "当前项目 · ",
+  "projectLabel": "◉  选择项目",
+  "statusText": "BUBBLE VISION ONLINE",
+  "quote": "MAKE THE UNKNOWN BEAUTIFUL",
+  "image": "dream-reference.jpg",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.78,
+    "focusY": 0.42,
+    "safeArea": "left",
+    "taskMode": "ambient"
+  }
+}
